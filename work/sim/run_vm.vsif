@@ -57,5 +57,10 @@ group all_test {
     ------------------------------------------------------------
     -- Add your tests here -------------------------------------
     ------------------------------------------------------------
+      test test7 {
+      	   run_script: "cd $ENV(PWD) ; xrun -f run_vm.f +UVM_TESTNAME=random_test -define TEST7" ;
+           scan_script: "vm_scan.pl ius.flt shell.flt" ;
+	   count : 20;
+      };
 
 };

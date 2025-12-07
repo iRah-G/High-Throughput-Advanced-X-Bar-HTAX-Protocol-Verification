@@ -1,0 +1,9 @@
+1764787689 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/design/htax_combinatoric_arbiter.v
+1764787689 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/design/htax_top.v
+1764787689 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/design/htax_outport_arbiter.v
+1764787690 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/tb/htax_defines.sv
+1764787692 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/tb/htax_top.sv
+1764819878 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/tb/htax_tx_interface.sv
+1764787691 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/tb/htax_pkg.sv
+1765070878 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/design/htax_outport_data_mux.v
+1764888831 /home/grads/r/rahigaikwad/lab-10-new/lab-10-iRah-G/work/tb/htax_rx_interface.sv

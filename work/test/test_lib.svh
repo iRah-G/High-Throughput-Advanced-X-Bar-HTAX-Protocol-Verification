@@ -7,3 +7,4 @@
 `include "base_test.sv"
 `include "simple_random_test.sv"
 `include "multiport_sequential_random_test.sv"
+`include "random_test.sv"
